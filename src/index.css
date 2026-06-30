@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Teko:wght@500;600;700&display=swap');
+
+:root {
+  --page-bg: #0a0a0a;
+  --panel-bg: #121212;
+  --panel-2: #181818;
+  --heading-text: #f3efe7;
+  --body-text: #ddd7cb;
+  --muted-text: #b3ab9b;
+  --soft-text: #8b8477;
+  --line: rgba(255, 255, 255, 0.08);
+  --accent: #e5b443;
+  --soft-shadow: 0 30px 80px rgba(0, 0, 0, 0.38);
+  --font-body: 'Manrope', sans-serif;
+  --font-display: 'Teko', sans-serif;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  font-weight: 500;
+  color: var(--body-text);
+  background: var(--page-bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background:
+    radial-gradient(circle at top left, rgba(229, 180, 67, 0.12), transparent 28%),
+    radial-gradient(circle at top right, rgba(229, 180, 67, 0.06), transparent 20%),
+    linear-gradient(180deg, #0b0b0b 0%, #0a0a0a 100%);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
+button,
+a {
+  transition:
+    transform 180ms ease,
+    border-color 180ms ease,
+    background-color 180ms ease,
+    color 180ms ease,
+    box-shadow 180ms ease;
+}
+
+a:hover,
+button:hover {
+  transform: translateY(-1px);
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.shell {
+  min-height: 100vh;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
