@@ -7,9 +7,11 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "oxlint",
+    "campaign:meta:draft": "node scripts/prepare-meta-campaign-draft.mjs",
     "preview": "vite preview"
   },
   "dependencies": {
+    "pg": "^8.22.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
     "react-router-dom": "^7.18.0"

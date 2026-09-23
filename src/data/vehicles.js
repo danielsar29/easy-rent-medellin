@@ -1,4 +1,4 @@
-export const contact = {
+﻿export const contact = {
   whatsappNumber: '573104711489',
   phoneDisplay: '+57 310 471 1489',
   phoneLink: '+573104711489',
@@ -6,17 +6,20 @@ export const contact = {
 
 export const rentalTerms = {
   minimumDays: 2,
+  locale: 'es-CO',
+  currency: 'COP',
+  currencyLabel: 'COP',
   promotions: [
     { minDays: 5, discount: 5 },
     { minDays: 12, discount: 10 },
     { minDays: 20, discount: 15 },
+    { minDays: 30, discount: 20 },
   ],
 }
 
 export const siteStats = [
   { value: 'Medellín', label: 'entrega en hotel, apartamento u oficina' },
   { value: 'Rionegro', label: 'recogida y entrega en aeropuerto disponible' },
-  { value: '5.0', label: 'calificación de clientes en Google' },
 ]
 
 export const reviews = [
@@ -53,7 +56,7 @@ export const vehicles = [
     transmission: 'Automático',
     seats: 7,
     engine: '2.7',
-    pricePerDay: 400000,
+    pricePerDay: 360000,
     priceHeadline: 'Tarifa por día',
     cardImage: '/images/vehicles/fortuner/exterior-front.jpg',
     imageAlt: 'Toyota Fortuner negra en showroom de Easy Rent',
@@ -88,6 +91,60 @@ export const vehicles = [
     highlights: ['7 puestos', 'Transmisión automática', 'SUV amplia y cómoda', 'Ideal para equipaje'],
   },
   {
+    slug: 'toyota-fortuner-blanca-27',
+    name: 'Toyota Fortuner 2.7 Blanca',
+    category: 'SUV 7 puestos',
+    shortDescription: 'La misma Fortuner amplia y robusta, ahora en color blanco con interior beige.',
+    fitTitle: 'Viajes familiares, traslados con equipaje y recorridos más largos.',
+    fitCopy:
+      'La Fortuner blanca mantiene la misma capacidad, comodidad y presencia de la Fortuner principal, con una imagen más luminosa y elegante.',
+    fuel: 'Gasolina',
+    transmission: 'Automático',
+    seats: 7,
+    engine: '2.7',
+    pricePerDay: 360000,
+    priceHeadline: 'Tarifa por día',
+    cardImage: '/images/vehicles/fortuner-white/exterior-front.jpg',
+    imageAlt: 'Toyota Fortuner blanca en showroom de Easy Rent',
+    gallery: [
+      {
+        src: '/images/vehicles/fortuner-white/exterior-front.jpg',
+        alt: 'Toyota Fortuner blanca vista frontal',
+      },
+      {
+        src: '/images/vehicles/fortuner-white/exterior-side.jpg',
+        alt: 'Toyota Fortuner blanca vista lateral',
+      },
+      {
+        src: '/images/vehicles/fortuner-white/exterior-rear.jpg',
+        alt: 'Toyota Fortuner blanca vista trasera',
+      },
+      {
+        src: '/images/vehicles/fortuner-white/interior-seats.jpg',
+        alt: 'Toyota Fortuner blanca interior de asientos',
+      },
+      {
+        src: '/images/vehicles/fortuner-white/interior-dashboard.jpg',
+        alt: 'Toyota Fortuner blanca tablero interior',
+      },
+      {
+        src: '/images/vehicles/fortuner-white/interior-wheel.jpg',
+        alt: 'Toyota Fortuner blanca vista del volante',
+      },
+      {
+        src: '/images/vehicles/fortuner-white/trunk.jpg',
+        alt: 'Toyota Fortuner blanca baúl y tercera fila',
+      },
+    ],
+    included: [
+      'Atención por WhatsApp para disponibilidad y entrega',
+      'Entrega en Medellín según zona',
+      'Opción de recogida o entrega en aeropuerto',
+      'Seguro incluido según condiciones comerciales',
+    ],
+    highlights: ['7 puestos', 'Transmisión automática', 'SUV amplia y cómoda', 'Ideal para equipaje'],
+  },
+  {
     slug: 'mazda-cx30-25',
     name: 'Mazda CX-30 2.5',
     category: 'SUV premium',
@@ -99,7 +156,7 @@ export const vehicles = [
     transmission: 'Automático',
     seats: 5,
     engine: '2.5',
-    pricePerDay: 450000,
+    pricePerDay: 405000,
     priceHeadline: 'Tarifa por día',
     cardImage: '/images/vehicles/cx30/exterior-front.jpg',
     imageAlt: 'Mazda CX-30 blanca en showroom de Easy Rent',
@@ -141,7 +198,7 @@ export const vehicles = [
     transmission: 'Automático',
     seats: 5,
     engine: '1.5',
-    pricePerDay: 250000,
+    pricePerDay: 225000,
     priceHeadline: 'Tarifa por día',
     cardImage: '/images/vehicles/mazda2/exterior-front.jpg',
     imageAlt: 'Mazda 2 plateado en showroom de Easy Rent',
@@ -179,7 +236,7 @@ export const vehicles = [
     transmission: 'Automático',
     seats: 5,
     engine: '1.25',
-    pricePerDay: 180000,
+    pricePerDay: 162000,
     priceHeadline: 'Tarifa por día',
     cardImage: '/images/vehicles/picanto/exterior-front.jpg',
     imageAlt: 'Kia Picanto negro en showroom de Easy Rent',
@@ -206,3 +263,4 @@ export const vehicles = [
     highlights: ['5 puestos', 'Automático', 'Bajo consumo', 'Fácil de estacionar'],
   },
 ]
+

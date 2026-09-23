@@ -1,0 +1,48 @@
+{
+  "campaign_name": "Easy Rent | Internacional viajeros a Medellin | Sitio web",
+  "objective_recommendation": "Traffic/Landing page views now; add Meta Pixel before optimizing for website leads/reservations.",
+  "website": "https://easyrentmedellin.com",
+  "countries": [
+    {
+      "code": "USA",
+      "country": "Estados Unidos",
+      "language": "en",
+      "budget": 40000,
+      "ads": 12
+    },
+    {
+      "code": "USA",
+      "country": "Estados Unidos",
+      "language": "es",
+      "budget": 40000,
+      "ads": 6
+    },
+    {
+      "code": "MEXICO",
+      "country": "Mexico",
+      "language": "es",
+      "budget": 25000,
+      "ads": 6
+    },
+    {
+      "code": "ESPANA",
+      "country": "Espana",
+      "language": "es",
+      "budget": 25000,
+      "ads": 6
+    },
+    {
+      "code": "ITALIA",
+      "country": "Italia",
+      "language": "it",
+      "budget": 25000,
+      "ads": 2
+    }
+  ],
+  "pixel_status": "Meta Pixel not found in repo scan; Google Ads tag found.",
+  "do_not_publish_without_confirmation": true,
+  "notes": [
+    "Existing Europa draft has Spain only and website/conversions naming mismatch.",
+    "Italy is missing in Ads Manager but clean Italian videos are available."
+  ]
+}

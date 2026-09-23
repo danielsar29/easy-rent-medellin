@@ -21,6 +21,27 @@ const icons = {
       strokeWidth="1.8"
     />
   ),
+  calculator: (
+    <>
+      <rect
+        x="6"
+        y="3.8"
+        width="12"
+        height="16.4"
+        rx="2"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+      />
+      <path
+        d="M8.8 7.2h6.4M9 11h.2M12 11h.2M15 11h.2M9 14h.2M12 14h.2M15 14h.2M9 17h.2M12 17h3.2"
+        fill="none"
+        stroke="currentColor"
+        strokeLinecap="round"
+        strokeWidth="1.8"
+      />
+    </>
+  ),
   check: (
     <path
       d="M6 12.2l3.2 3.2L18 8.6"

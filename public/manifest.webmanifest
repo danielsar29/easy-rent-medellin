@@ -1,0 +1,19 @@
+{
+  "name": "Easy Rent Agenda",
+  "short_name": "Easy Rent",
+  "description": "Agenda, cotizador y confirmacion de reservas para Easy Rent A Car Medellin.",
+  "start_url": "/agenda",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0a0a0a",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/brand/easy-rent-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
